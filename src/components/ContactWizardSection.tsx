@@ -165,17 +165,11 @@ export function ContactWizardSection() {
               </div>
             </div>
 
-            <div className="space-y-1">
-              <p className="text-xs font-medium text-[#78746C]">Location &amp; Phone</p>
-              <p className="text-sm font-medium text-[#141413]">
+            <div className="space-y-1.5">
+              <p className="text-xs font-medium text-[#78746C]">Location</p>
+              <p className="text-lg font-bold tracking-tight text-[#141413]">
                 {PROFILE.location} · Remote &amp; Hybrid
               </p>
-              <a
-                href={PROFILE.phoneHref}
-                className="inline-block text-sm font-medium text-[#5C5A55] hover:text-[#EA580C] transition-colors tabular-nums"
-              >
-                {PROFILE.phone}
-              </a>
             </div>
 
             <div className="space-y-1.5">

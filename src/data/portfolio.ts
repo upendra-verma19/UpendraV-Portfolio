@@ -51,8 +51,6 @@ export const PROFILE = {
   headlineRole: 'Backend & Full-Stack Engineer',
   location: 'Noida, India',
   email: 'upendraverma9161@gmail.com',
-  phone: '+91 6378190793',
-  phoneHref: 'tel:+916378190793',
   photoUrl: portraitImg,
   cvPdfUrl: cvPdfAsset,
   links: {

@@ -124,7 +124,7 @@ export function ResumeModal({ open, onClose }: ResumeModalProps) {
                 </div>
                 <div className="text-xs text-[#5C5A55] sm:text-right space-y-0.5">
                   <p>
-                    {PROFILE.location} · {PROFILE.email} · {PROFILE.phone}
+                    {PROFILE.location} · {PROFILE.email}
                   </p>
                   <p>
                     GitHub: github.com/upendra-verma19 · LeetCode: leetcode.com/u/upendra_02
